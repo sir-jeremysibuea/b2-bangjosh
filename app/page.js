@@ -57,7 +57,7 @@ export default function Home() {
         <h2 className="text-3xl font-bold text-center mb-8">Kontak</h2>
         <div className="text-center space-y-4">
           <p>📞 0815-7578-9565</p>
-          <p>📍 Jl. Contoh No.123, Kota Anda</p>
+          <p>📍 Jl. Adi Sucipto N0.68, samping Kimia Farma persis</p>
         </div>
       </section>
 
